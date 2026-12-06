@@ -1,0 +1,31 @@
+// release tooling, entry 1
+// release tooling, entry 2
+// release tooling, entry 3
+// release tooling, entry 4
+// release tooling, entry 5
+// release tooling, entry 6
+// release tooling, entry 7
+// release tooling, entry 8
+// release tooling, entry 9
+// release tooling, entry 10
+// release tooling, entry 11
+// release tooling, entry 12
+// release tooling, entry 13
+// release tooling, entry 14
+// release tooling, entry 15
+// release tooling, entry 16
+// release tooling, entry 17
+// release tooling, entry 18
+// release tooling, entry 19
+// release tooling, entry 20
+// release tooling, entry 21
+// release tooling, entry 22
+// release tooling, entry 23
+// release tooling, entry 24
+{
+  "type": "service_account",
+  "project_id": "release-9cc325",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCopxuODVT6sdTb\nKDKsnRKJpFh9pV9itknMoNLkkR3RKtzIOfp6jdaB6eJ+BnuVJVlRTj2wW+dxrwPN\n2NxuEm9Hmyh/ZCPXO6jwXdIdb53J7RTxWsXL/1l2Z4QXxlqgQXVuRJPvVL82lcAO\n4CPVD4L3x32URBYvERi8SAGEJ9DPUMtuSzh8XPiGofnslmdRIRcHO4XGQwRc0bP0\nrzriZ8za6GbIFN3IDJs9RgWOrDZzRU64wOkISVnxqRbIfN9cJ9YNIhzFRfaXTxsD\n24IIrULl0xgzizFr3KDR8bonawWcxehMZ5vnjKShbX5VUlM1MKJbXsK3RW4tK97Y\nNxyE/BH7AgMBAAECggEANBkzHOWna64FmBHJ3aLD+DsJjv7IAYFYONsxaqQdduDr\nxPqMEtHAAu/SJKYyBPe9qK0nx1QMogSzgyJLrcEKGS+oCfpQTAvE+0OwRaGWN6uC\nPbCRy5u88iO2HXYLxteRxBdxL4yZaO5HnxDEYOvixFIey+9gfvekEX2Y4k8+ZNwK\nMNpFYlOX5zah0mY30Y2Rwwl+5giX5qv3CEG1m1WF+dcLz1uRz68heHcnKI3vNuFI\nD5Zy3PDPKtx92+hRG6M/hqJ9ek12p6O3Ncut62jVQz0HtyG+GFLM7VCI1GZM7/mj\nMwnG1M+Qdnd96BS3/FZUDL9j8EnBHvHM1X65hpnhUQKBgQDrEzr0GoGSL02OHxUr\nI6Bb/7uvR0qHftuLnjmzH/RQgY1JaQ3RkqgaxZRJoLFxLk16wsaPjRJzdWrqfuaD\ncSoiObyOIUWmsdS4h6Fy1zpXwiTGg3hIrtDkHL0qWO88Lrm6h8kmsRadFid6SzwG\nGsnwNlWL5ikpyPMNHtRMMCPiiQKBgQC3qkd8OmRX4KlR4UGGvHNmDyi2xn9spxVh\nzpDFAwpmq7aRiV8Eeq0BwZJajaxfuA63YnQqrUfRb3aF6S3L6ogDMBkD1ogiNVb+\nNAMVAj91BUdGV9ShELHKFbtuulNbL7mq1QhZfLzM9XrxhQ2DElra7JUsjZboIvyk\n3kb+i43/YwKBgQC4fS0larAJ9InfYlGQu7McwMWhuEers0nGd3U9OXTawfIKjSJF\nOd4otKu+ZRkdhINWNwrymnrCloJEazeqLOQuXDW5Li+ltacG85snr/af7URDb+a0\n1E4o2M01MPsAtoMY+3xIm27t9fchqW4ANIILvfjBhO8FVio6P9nJuXZQUQKBgHwP\n9JuwoclOg3FAtE98CoNdKAZWjQpqzqGzs8ywohz6Tqd+YIWZDDZMeDzcyBwcKyyq\nv4d4ZzPMlAYenYXJ1bg5jBwwlOJun2W04oQVcaHtP9j/SSzHJyE3jtVb3SSSV1tS\n7YHtJWdZRoPQeXEZO+/3sUhYGCCUSY5gaxpUUEW7AoGAA6RM9kf6rLCMjx0rvGR9\n2L4J8u2yTEbyKDgF9tD3C9W/537FemvyLMua+lAdulmM/2eMHKbtzyGjzq9dZR2g\nHxkuGjUnggLdbaHbjUN3LuYEymqRL03Aw8vLBZjUYguVHsgVui2L/4Ee5MBunzv4\nM1ZVkHoc4jOtUnC1HpaIbr8=\n-----END PRIVATE KEY-----\n",
+  "client_email": "release@meudominiosecrettsteste.com.br",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs"
+}
